@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import sys
+
+from triplet_index_lab.cli import main
+
+sys.exit(main())
