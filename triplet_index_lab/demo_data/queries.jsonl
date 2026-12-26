@@ -1,0 +1,8 @@
+{"id":"q1","text":"Who founded the Velmora Observatory?","relevant":["d01"]}
+{"id":"q2","text":"Who is the operator of the Brakka ferry?","relevant":["d04"]}
+{"id":"q3","text":"Who chairs the cooperative that runs the Brakka ferry?","relevant":["d04","d05"]}
+{"id":"q4","text":"Where is the grain for Quillon bread grown?","relevant":["d07"]}
+{"id":"q5","text":"Who designed the Harth aqueduct?","relevant":["d09"]}
+{"id":"q6","text":"Which archive manages the Cask Street reading room?","relevant":["d12"]}
+{"id":"q7","text":"What is the largest town where the Quillon rye grows?","relevant":["d07","d08"]}
+{"id":"q8","text":"What did Ilse Harrow write?","relevant":["d02"]}
